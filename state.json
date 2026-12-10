@@ -2674,49 +2674,49 @@
       "notified": [
         300
       ],
-      "views": 435,
-      "checked_at": "2026-12-10T18:45:55+00:00"
+      "views": 443,
+      "checked_at": "2026-12-10T19:24:11+00:00"
     },
     "so____ya95/DgwCtAOHT2C": {
       "notified": [],
-      "views": 105,
-      "checked_at": "2026-12-10T18:45:56+00:00"
+      "views": 106,
+      "checked_at": "2026-12-10T19:24:11+00:00"
     },
     "so____ya95/Dgwc6R6HbPp": {
       "notified": [
         300
       ],
-      "views": 1286,
-      "checked_at": "2026-12-10T18:45:54+00:00"
+      "views": 1303,
+      "checked_at": "2026-12-10T19:24:10+00:00"
     },
     "so____ya95/Dgwc7VWneth": {
       "notified": [],
-      "views": 216,
-      "checked_at": "2026-12-10T18:45:54+00:00"
+      "views": 221,
+      "checked_at": "2026-12-10T19:24:10+00:00"
     },
     "so____ya95/Dgw0a_pFLbm": {
       "notified": [
         300
       ],
-      "views": 823,
-      "checked_at": "2026-12-10T18:45:52+00:00"
+      "views": 832,
+      "checked_at": "2026-12-10T19:24:09+00:00"
     },
     "so____ya95/Dgw0b5_lLwQ": {
       "notified": [],
-      "views": 169,
-      "checked_at": "2026-12-10T18:45:53+00:00"
+      "views": 170,
+      "checked_at": "2026-12-10T19:24:10+00:00"
     },
     "so____ya95/Dgw81BBB8-p": {
       "notified": [
         300
       ],
-      "views": 36153,
-      "checked_at": "2026-12-10T18:45:51+00:00"
+      "views": 38666,
+      "checked_at": "2026-12-10T19:24:09+00:00"
     }
   },
   "accounts_seen": [
     "so____ya95"
   ],
-  "fail_runs": 1,
+  "fail_runs": 0,
   "broken": false
 }
