@@ -2851,29 +2851,29 @@
       "notified": [
         300
       ],
-      "views": 1588,
-      "checked_at": "2026-12-14T03:45:54+00:00"
+      "views": 1594,
+      "checked_at": "2026-12-14T06:17:11+00:00"
     },
     "so____ya95/Dg4EqtSHXrb": {
       "notified": [
         300
       ],
-      "views": 477,
-      "checked_at": "2026-12-14T03:45:54+00:00"
+      "views": 481,
+      "checked_at": "2026-12-14T06:17:11+00:00"
     },
     "so____ya95/Dg4NGxUHc10": {
       "notified": [
         300
       ],
-      "views": 767,
-      "checked_at": "2026-12-14T03:45:54+00:00"
+      "views": 774,
+      "checked_at": "2026-12-14T06:17:10+00:00"
     },
     "so____ya95/Dg4NFfEnYPw": {
       "notified": [
         300
       ],
-      "views": 3911,
-      "checked_at": "2026-12-14T03:45:53+00:00"
+      "views": 3921,
+      "checked_at": "2026-12-14T06:16:58+00:00"
     },
     "so____ya95/Dg4Ujo9nTMH": {
       "notified": [
@@ -2907,6 +2907,6 @@
   "accounts_seen": [
     "so____ya95"
   ],
-  "fail_runs": 9,
+  "fail_runs": 10,
   "broken": true
 }
