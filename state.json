@@ -3245,32 +3245,32 @@
       "notified": [
         300
       ],
-      "views": 5697,
-      "checked_at": "2026-12-19T13:15:54+00:00"
+      "views": 5958,
+      "checked_at": "2026-12-19T13:41:08+00:00"
     },
     "so____ya95/DhHuMxPmoCG": {
       "notified": [
         300
       ],
-      "views": 653,
-      "checked_at": "2026-12-19T13:15:55+00:00"
+      "views": 669,
+      "checked_at": "2026-12-19T13:41:08+00:00"
     },
     "so____ya95/DhIEBgcmmRY": {
       "notified": [
         300
       ],
-      "views": 472,
-      "checked_at": "2026-12-19T13:15:54+00:00"
+      "views": 492,
+      "checked_at": "2026-12-19T13:41:07+00:00"
     },
     "so____ya95/DhIPmFHGiPP": {
       "notified": [],
-      "views": 173,
-      "checked_at": "2026-12-19T13:15:53+00:00"
+      "views": 190,
+      "checked_at": "2026-12-19T13:41:06+00:00"
     }
   },
   "accounts_seen": [
     "so____ya95"
   ],
-  "fail_runs": 1,
+  "fail_runs": 0,
   "broken": false
 }
